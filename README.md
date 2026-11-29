@@ -2,6 +2,8 @@
 
 Aplicación para consultar los precios de Bitcoin, Ethereum y Solana con la API de CoinGecko. Permite buscar criptomonedas, elegir la moneda de cotización, ver detalles y guardar favoritas.
 
+Aplicación publicada: https://pulso-abierto-teal.vercel.app/
+
 ## Tecnologías
 
 React, TypeScript, Vite, React Router, Zustand, Zod, Vitest y Testing Library.
@@ -47,5 +49,5 @@ El código que obtiene los mensajes de error estaba repetido en las pantallas de
 - Pruebas: 5 aprobadas.
 - Build: generado correctamente.
 - Vista previa: comprobada. La consulta, el detalle y las favoritas funcionaron correctamente.
-- Publicación en Vercel y enlace público: pendientes.
-- Fecha de verificación parcial: 29/11/2026.
+- Publicación en Vercel: realizada y comprobada. Funcionan la consulta, el detalle, la recarga, las favoritas y el formulario. También comprobé la vista móvil.
+- Fecha de verificación: 29/11/2026.
