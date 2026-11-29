@@ -46,6 +46,6 @@ El código que obtiene los mensajes de error estaba repetido en las pantallas de
 
 - Pruebas: 5 aprobadas.
 - Build: generado correctamente.
-- Vista previa: pendiente de probar.
+- Vista previa: comprobada. La consulta, el detalle y las favoritas funcionaron correctamente.
 - Publicación en Vercel y enlace público: pendientes.
 - Fecha de verificación parcial: 29/11/2026.
